@@ -66,3 +66,5 @@ entry.focus_set()
 
 # Запуск главного цикла
 root.mainloop()
+
+# Пасхалка
